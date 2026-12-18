@@ -46,9 +46,9 @@
 | :--- | :--- | :--- |
 | **Multimodal Anemia Detection Using Convolution Neural Network and Ensemble Learning** | Stacked ensemble over multiple modalities for non-invasive anemia screening | ✅ Accepted — CVIP 2025 |
 | **Suicidal Text Detection Using Machine Learning and Large Language Model** | NLP approach to classifying distress and emotion in text | ✅ Published — ICRAIS 2025 |
-| **Robustness of Lightweight Retrieval on Metadata-Stripped Medical Images** |  | 📝 Paper writting |
+| **Degradation‑Conditional Robustness in Metadata‑Stripped Medical Image Retrieval: An Empirical Evaluation** |  | ✅ Accepted — ISAS 2026 |
+| **Water, Not Watts: What Indian Data Centre Disclosure Cannot Say About Water** |  | ✅ Accepted — COMSNETS IIGW Workshop 2026 |
 | **Decoding Group Affect: A Systematic Review and Research Agenda** |  | 📝 Paper writting |
-| **Water, Not Watts: Re-examining the Water Footprint of Liquid-Cooled AI Data Centres in India** |  | 📝 Paper done |
 | **Battery-Evaluation** |  | 🔬 In progress |
 | **VLM benchmark on Indian government forms** |  | 🔬 In progress |
 | **Architecture and Precision Leakage in Quantised Edge AI** |  | 🔬 In progress |
