@@ -44,8 +44,8 @@
 
 | Work | What it explores | Status |
 | :--- | :--- | :--- |
-| **Multimodal Anemia Detection Using Convolution Neural Network and Ensemble Learning** | Stacked ensemble over multiple modalities for non-invasive anemia screening | ✅ Accepted — CVIP 2025 |
 | **Suicidal Text Detection Using Machine Learning and Large Language Model** | NLP approach to classifying distress and emotion in text | ✅ Published — ICRAIS 2025 |
+| **Multimodal Anemia Detection Using Convolution Neural Network and Ensemble Learning** | Stacked ensemble over multiple modalities for non-invasive anemia screening | ✅ Accepted — CVIP 2025 |
 | **Degradation‑Conditional Robustness in Metadata‑Stripped Medical Image Retrieval: An Empirical Evaluation** |  | ✅ Accepted — ISAS 2026 |
 | **Water, Not Watts: What Indian Data Centre Disclosure Cannot Say About Water** |  | ✅ Accepted — COMSNETS IIGW Workshop 2026 |
 | **Decoding Group Affect: A Systematic Review and Research Agenda** |  | 📝 Paper writting |
